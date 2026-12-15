@@ -4,7 +4,7 @@ on:
      environment:
        description: 'env to deploy to'
        required: true
-       default: 'production'
+       default: 'qa'
        type: choice
        options:
          - prod
