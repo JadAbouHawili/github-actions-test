@@ -10,4 +10,4 @@ jobs:
   deploy:
     runs-on: ubuntu-latest
     steps:
-      - run: echo "Done deploying to ${{ github.inputs.environment }}"
+      - run: echo "Done deploying to ${{ github.event.inputs.environment }}"
