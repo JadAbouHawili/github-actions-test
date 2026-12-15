@@ -5,6 +5,11 @@ on:
        description: 'env to deploy to'
        required: true
        default: 'production'
+       type: choice
+       options:
+         - prod
+         - qa
+         - dev
 
 jobs:
   deploy:
